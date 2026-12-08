@@ -1,0 +1,284 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #3b2a20;
+    background-color: #fffdf9;
+    line-height: 1.6;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    background-color: #3b2a20;
+    padding: 15px 20px;
+    text-align: center;
+}
+
+.logo {
+    color: #f5c16c;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: bold;
+    margin-right: 18px;
+}
+
+.nav-links a {
+    color: white;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: 1px solid #f5c16c;
+    padding: 6px 14px;
+    border-radius: 25px;
+    margin: 4px 5px;
+    font-size: 14px;
+    display: inline-block;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-links a:hover {
+    background-color: #f5c16c;
+    color: #3b2a20;
+}
+
+/* ================= HERO ================= */
+.hero {
+    background-color: #c8742f;
+    padding: 80px 20px;
+    text-align: center;
+    color: white;
+}
+
+.hero-small {
+    font-style: italic;
+    font-size: 18px;
+    color: #fdf2e3;
+}
+
+.hero-title {
+    font-size: 50px;
+    text-transform: uppercase;
+    font-family: Georgia, serif;
+    padding: 1px 10px;
+    margin: 10px 0px;
+    letter-spacing: 2px;
+}
+
+.hero-text {
+    font-size: 20px;
+    font-family: Georgia, serif;
+    padding: 1px 10px;
+    margin: 20px 0px;
+}
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    text-transform: uppercase;
+    margin: 10px 0px;
+    padding: 12px 26px;
+    color: white;
+    border-radius: 25px;
+    background-color: #3b2a20;
+    border: 1px solid #f5c16c;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn:hover {
+    background-color: #f5c16c;
+    color: #3b2a20;
+}
+
+/* ================= SECTIONS ================= */
+.section {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.section-light {
+    background-color: #fdf6ec;
+}
+
+.section-title {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    color: #3b2a20;
+    border-bottom: 3px solid #c8742f;
+    width: fit-content;
+    padding-bottom: 8px;
+    margin: 0 auto 35px;
+}
+
+/* ================= ABOUT ================= */
+.about-text {
+    max-width: 780px;
+    font-size: 20px;
+    color: #5c4333;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+/* ================= MENU ================= */
+#menu {
+    padding-left: max(20px, calc((100% - 900px) / 2));
+    padding-right: max(20px, calc((100% - 900px) / 2));
+}
+
+#menu .card {
+    display: inline-block;
+    vertical-align: top;
+    width: 260px;
+    min-height: 230px;
+    margin: 12px;
+    padding: 24px 18px;
+    background-color: #ffffff;
+    border: 1px solid #ebd9c3;
+    border-radius: 14px;
+    box-shadow: 0 4px 10px rgba(59, 42, 32, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(59, 42, 32, 0.14);
+}
+
+.card-icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.card-title {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    color: #3b2a20;
+    margin-bottom: 8px;
+}
+
+.card-text {
+    font-size: 14px;
+    color: #6b5243;
+    margin-bottom: 14px;
+    min-height: 44px;
+}
+
+.price {
+    display: inline-block;
+    background-color: #f5c16c;
+    color: #3b2a20;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 5px 14px;
+    border-radius: 20px;
+}
+
+.tag.sold-out {
+    display: none;
+}
+
+/* ================= OFFER ================= */
+.offer {
+    background-color: #3b2a20;
+    color: white;
+    text-align: center;
+    padding: 28px 20px;
+    border-top: 3px solid #f5c16c;
+    border-bottom: 3px solid #f5c16c;
+}
+
+.offer-text {
+    font-size: 20px;
+    font-family: Georgia, serif;
+}
+
+.offer-text strong {
+    color: #f5c16c;
+}
+
+/* ================= REVIEWS ================= */
+.reviews-box {
+    max-width: 700px;
+    height: 240px;
+    overflow: scroll;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #fdf6ec;
+    border: 2px solid #ebd9c3;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.review {
+    background-color: #ffffff;
+    padding: 14px 16px;
+    margin-bottom: 12px;
+    border-left: 4px solid #c8742f;
+    border-radius: 6px;
+    font-style: italic;
+    color: #4a372b;
+}
+
+.review:last-child {
+    margin-bottom: 0;
+}
+
+.reviewer {
+    display: inline-block;
+    font-style: normal;
+    font-weight: bold;
+    color: #c8742f;
+    margin-left: 6px;
+}
+
+/* ================= CONTACT ================= */
+.info-box {
+    display: inline-block;
+    vertical-align: top;
+    width: 260px;
+    min-height: 150px;
+    margin: 12px;
+    padding: 24px 18px;
+    background-color: #ffffff;
+    border: 1px solid #ebd9c3;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(59, 42, 32, 0.06);
+}
+
+.info-title {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    color: #3b2a20;
+    margin-bottom: 10px;
+}
+
+.info-box p {
+    color: #5c4333;
+    font-size: 15px;
+}
+
+.closed {
+    color: #c0392b;
+    font-weight: bold;
+}
+
+.secret {
+    visibility: hidden;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+    background-color: #3b2a20;
+    color: #f5c16c;
+    text-align: center;
+    padding: 22px 20px;
+    font-size: 14px;
+}
